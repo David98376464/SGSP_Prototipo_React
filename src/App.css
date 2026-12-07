@@ -1,0 +1,27 @@
+/* Utilidades propias de la versión React (no existían en el prototipo) */
+.sgsp-vacio {
+  text-align: center;
+  padding: 28px;
+  color: #6b7280;
+}
+.sgsp-boton-link {
+  background: none;
+  border: none;
+  color: #0b5ea8;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+  text-decoration: underline;
+}
+.sgsp-fila-cliente {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.sgsp-fila-cliente select,
+.sgsp-fila-cliente input {
+  flex: 1;
+}
+.sgsp-fila-cliente button {
+  white-space: nowrap;
+}

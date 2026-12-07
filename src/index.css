@@ -1,0 +1,5 @@
+/* Estilos globales mínimos. El diseño de cada pantalla viene de los CSS del
+   prototipo, que se cargan por pantalla con usarEstilos (ver Componentes). */
+#root {
+  min-height: 100vh;
+}
